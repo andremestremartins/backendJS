@@ -4,7 +4,7 @@ const db = mysql.createPool({
   host: "localhost",
   user: "root",
   password: "123",
-  database: "crud_js_ex",
+  database: "crud_js_ex", 
   waitForConnections: true,
   connectionLimit: 10,
   queueLimit: 0
